@@ -16,5 +16,7 @@ Create an API key and save the Key, Secret, and URL
 Add a .env file to the working directory and add API key credentials
 
 SERVER_URL = 'url'
+
 KEY = 'key'	
+
 SECRET = 'secret' 
