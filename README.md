@@ -1,11 +1,6 @@
 # SimpleWorkflowAsCode-Python
 This is example will create and register a workflow, create, register, and start a worker to poll Conductor, and run the workflow.
 
-Before running, 
-
-- make sure to supply an API key with the necessary permisions.
-- install the necessary libraries
-
 ## Prerequisites
 
 - Python **3.8**
