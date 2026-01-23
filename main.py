@@ -25,7 +25,7 @@ def register_workflow(workflow_executor: WorkflowExecutor) -> ConductorWorkflow:
 def get_task_definition():
     
     task_def = TaskDef()
-    task_def.name = 'insertUserData_1'
+    task_def.name = 'insertUserData'
     task_def.retry_count = 3,
     task_def.retry_logic = 'FIXED'
     task_def.retry_delay_seconds = 60
@@ -67,7 +67,7 @@ def main():
     print(f'\nworkflow result: {workflow_run.output["result"]}\n')
     print(f'see the workflow execution here: {api_config.ui_host}/execution/{workflow_run.workflow_id}\n')
 
-    #task_handler.stop_processes()
+    task_handler.stop_processes()
 
 if __name__ == '__main__':
     main()
